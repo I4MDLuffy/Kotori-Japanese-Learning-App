@@ -13,6 +13,8 @@ import com.russhwolf.settings.SharedPreferencesSettings
  * Holds the Android application context. Initialised once in MainActivity.onCreate()
  * before any repository is accessed.
  */
+
+
 internal object AndroidPlatform {
     lateinit var context: Context
         private set
